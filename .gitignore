@@ -1,0 +1,13 @@
+# Configuração real da empresa (IPs, caminhos, códigos do SAP)
+config.py
+
+# Planilhas e relatórios com dados reais
+*.xlsx
+*.xlsm
+*.xls
+dados/
+Romaneio/
+relatorios/
+
+__pycache__/
+*.pyc
